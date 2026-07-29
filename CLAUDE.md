@@ -17,7 +17,9 @@ Coding Style
 - Comment only when necessary.
 
 - Follow clean architecture.
+- Write clean and readable code.
 
 Git
 
 Use Conventional Commits.
+
